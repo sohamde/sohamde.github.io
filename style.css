@@ -100,8 +100,9 @@ h1 {
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 0.93;
+  aspect-ratio: 1;
   object-fit: cover;
+  border-radius: 50%;
 }
 .intro {
   grid-area: intro;
